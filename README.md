@@ -1,8 +1,8 @@
 <h1 align="center">Hello👋 this is stormwyrmx</h1>
 
-- 🔭 I've been **learning Java & Backend Development for the past year and a half.**
+- 🔭 I've been **learning Java & Python for the past year.**
 
-- 🌱 I’m currently study **python and machine learning.**
+- 🌱 I’m currently study **AI Agent**
 
 - 📫 Email address **stormwyrmx@gmail.com**
 
